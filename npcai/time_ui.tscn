@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://48nnpqchdfcb"]
+
+[ext_resource type="Script" uid="uid://cswb6r5dk3ocw" path="res://time_ui.gd" id="1_s1rui"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1037758323]
+script = ExtResource("1_s1rui")
+
+[node name="Label" type="Label" parent="." unique_id=1635280764]
+offset_right = 40.0
+offset_bottom = 23.0

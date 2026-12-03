@@ -1,0 +1,306 @@
+[gd_scene format=3 uid="uid://cog2xciohgvux"]
+
+[ext_resource type="Script" uid="uid://cmaqldanfd6k3" path="res://npc.gd" id="1_7drp4"]
+[ext_resource type="Texture2D" uid="uid://da0y4mv6d6olb" path="res://Assets/Susan.png" id="2_rnx6t"]
+[ext_resource type="Texture2D" uid="uid://d0ysej44diwrm" path="res://Assets/PC _ Computer - Stardew Valley - Non-Playable Characters - Abigail.png" id="2_yi1oo"]
+[ext_resource type="Script" uid="uid://dhmyb11lwh22d" path="res://NpcDataExporter.gd" id="3_rnx6t"]
+[ext_resource type="Script" uid="uid://bwt4xtn8pgtyu" path="res://parser.gd" id="4_fx5x2"]
+[ext_resource type="Script" uid="uid://ol2bebctokxx" path="res://NPCAI_Bridge.gd" id="5_p3sdg"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yqnr1"]
+radius = 2.0
+height = 10.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ng681"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rnx6t"]
+atlas = ExtResource("2_yi1oo")
+region = Rect2(0, 128, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx5x2"]
+atlas = ExtResource("2_yi1oo")
+region = Rect2(16, 128, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3sdg"]
+atlas = ExtResource("2_yi1oo")
+region = Rect2(32, 128, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ttiet"]
+atlas = ExtResource("2_yi1oo")
+region = Rect2(48, 128, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_id7q4"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdhhk"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2inu8"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1gh5"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 64, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujbgj"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1qub"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_71jn0"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unkqx"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(32, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xutiw"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(48, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvdkh"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tbn0o"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(16, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l3fy3"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(32, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mnt3u"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(48, 96, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecsyn"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_law5u"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(16, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_epdy3"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(32, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1bsq"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(48, 32, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k4ujp"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(0, 64, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paop5"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(16, 64, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_24ex2"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(32, 64, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r83ju"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(48, 64, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe1jq"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(32, 128, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ym7na"]
+atlas = ExtResource("2_rnx6t")
+region = Rect2(48, 128, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gfpra"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ng681")
+}],
+"loop": 1,
+"name": &"eat",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rnx6t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fx5x2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3sdg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ttiet")
+}],
+"loop": 1,
+"name": &"flute",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_id7q4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdhhk")
+}],
+"loop": 1,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2inu8")
+}],
+"loop": 1,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1gh5")
+}],
+"loop": 1,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujbgj")
+}],
+"loop": 1,
+"name": &"talk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1qub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_71jn0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_unkqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xutiw")
+}],
+"loop": 1,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jvdkh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tbn0o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l3fy3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mnt3u")
+}],
+"loop": 1,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecsyn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_law5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_epdy3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1bsq")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k4ujp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_paop5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_24ex2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r83ju")
+}],
+"loop": 1,
+"name": &"walk_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe1jq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ym7na")
+}],
+"loop": 1,
+"name": &"work",
+"speed": 5.0
+}]
+
+[node name="Abigail" type="CharacterBody2D" unique_id=1221430137]
+script = ExtResource("1_7drp4")
+npc_name = "Abigail"
+relationships = Dictionary[String, float]({})
+personality = Dictionary[String, float]({
+"Agreeableness": 0.7,
+"Conscientiousness": 0.6,
+"Extraversion": 0.9,
+"Neuroticism": 0.6,
+"Openness": 0.6
+})
+hobbies = Array[String](["flute"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1764563551]
+position = Vector2(0, -5.915)
+shape = SubResource("CapsuleShape2D_yqnr1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1132560494]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_gfpra")
+animation = &"work"
+autoplay = "idle"
+offset = Vector2(0, -14.95)
+
+[node name="NPCDataExporter" type="Node2D" parent="." unique_id=1140109639]
+script = ExtResource("3_rnx6t")
+
+[node name="NPCController" type="Node2D" parent="." unique_id=1494582626]
+script = ExtResource("4_fx5x2")
+
+[node name="NPCAIBridge" type="Node2D" parent="." unique_id=542290363]
+script = ExtResource("5_p3sdg")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="NPCAIBridge" unique_id=448733531]

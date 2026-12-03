@@ -1,9 +1,10 @@
 import random
 
-from langchain_groq import ChatGroq
+
+from langchain_google_genai import ChatGoogleGenerativeAI
 
 from config.settings import (
-    GROQ_API_KEY,
+    GEMINI_API_KEY,
     MODEL_NAME,
     TEMPERATURE,
     DAY_DURATION,
@@ -45,9 +46,11 @@ from input.player_input import (
 # LLM
 # ======================================================
 
-llm = ChatGroq(
-    api_key=GROQ_API_KEY,
+from langchain_google_genai import ChatGoogleGenerativeAI
+
+llm = ChatGoogleGenerativeAI(
     model=MODEL_NAME,
+    google_api_key=GEMINI_API_KEY,
     temperature=TEMPERATURE
 )
 

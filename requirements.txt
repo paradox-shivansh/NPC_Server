@@ -4,7 +4,7 @@ langchain-core
 tiktoken
 pydantic
 python-dotenv
-
+langchain-google-genai
 # PostgreSQL
 
 psycopg

@@ -10,13 +10,12 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(PROJECT_ROOT / ".env")
 
 
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 MODEL_NAME = os.getenv(
     "MODEL_NAME",
-    "openai/gpt-oss-120b"
+    "gemini-3.5-flash-lite"
 )
-
 TEMPERATURE = float(
     os.getenv("TEMPERATURE", "0.7")
 )
@@ -30,7 +29,7 @@ SIMULATION_STEP = int(
 )
 
 
-if not GROQ_API_KEY:
+if not GEMINI_API_KEY:
     raise ValueError(
-        "GROQ_API_KEY not found in NPC_Server/.env"
+        "GEMINI_API_KEY not found in NPC_Server/.env"
     )

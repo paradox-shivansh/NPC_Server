@@ -5,7 +5,7 @@ from typing import List, Literal
 class MemoryDecision(BaseModel):
     """
     Decides how the current user message
-    should interact with the memory system.
+    should interact for the memory  system.
     """
 
     intent: Literal[
